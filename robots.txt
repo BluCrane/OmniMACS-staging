@@ -1,6 +1,3 @@
 User-agent: *
-Disallow: /unsubscribe.html
-Disallow: /confirmation.html
-Disallow: /thankyou.html
 
 Sitemap: https://omnimacs.co.za/sitemap.xml
