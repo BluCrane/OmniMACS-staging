@@ -30,7 +30,7 @@ Tech agencies build brilliant software, but their own tech stack is often a patc
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Web & Footprint Development</h3>
-<p class="text-muted">Audit and deploy fast, high-converting websites tailored for SEO and Generative Engine Optimization (GEO).</p>
+<p class="text-muted">Audit and deploy fast, high-converting websites tailored for SEO and Generative Engine Optimisation (GEO).</p>
 <ul class="list-unstyled text-muted mt-3">
 <li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Custom WordPress / Static Sites</li>
 <li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Brand Consistency</li>
@@ -79,7 +79,7 @@ Tech agencies build brilliant software, but their own tech stack is often a patc
 <div class="col-md-4">
 <div class="step-number">1</div>
 <h4 class="fw-bold">Audit & Blueprint</h4>
-<p class="text-muted">We evaluate your current tech stack and design an optimized infrastructure plan.</p>
+<p class="text-muted">We evaluate your current tech stack and design an optimised infrastructure plan.</p>
 </div>
 <div class="col-md-4">
 <div class="step-number">2</div>
@@ -102,6 +102,6 @@ Tech agencies build brilliant software, but their own tech stack is often a patc
 <p class="lead mb-5 mx-auto" style="max-width: 600px; font-weight: 500;">
 Secure your digital foundation so you can scale without friction.
 </p>
-<a href="#" class="btn btn-brand-dark btn-lg px-5 py-3">Request an Architecture Call</a>
+<a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-dark btn-lg px-5 py-3">Request an Architecture Call</a>
 </div>
 </section>
