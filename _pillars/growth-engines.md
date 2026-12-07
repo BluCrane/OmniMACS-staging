@@ -89,7 +89,7 @@ Stop wasting budget on disjointed tactics and long-term agency retainers that do
 <div class="col-md-4">
 <div class="step-number">3</div>
 <h4 class="fw-bold">Handover or Iterate</h4>
-<p class="text-muted">Analyze the data, optimize the engines, and scale the winners.</p>
+<p class="text-muted">Analyse the data, optimise the engines, and scale the winners.</p>
 </div>
 </div>
 </div>
@@ -102,6 +102,6 @@ Stop wasting budget on disjointed tactics and long-term agency retainers that do
 <p class="lead mb-5 mx-auto" style="max-width: 600px; font-weight: 500;">
 Ignite your revenue engines with data-backed execution sprints.
 </p>
-<a href="#" class="btn btn-brand-dark btn-lg px-5 py-3">Request a Growth Call</a>
+<a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-dark btn-lg px-5 py-3">Request a Growth Call</a>
 </div>
 </section>
