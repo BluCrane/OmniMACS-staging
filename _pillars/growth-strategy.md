@@ -23,7 +23,7 @@ card_summary: We define your business model canvas, architect demand-generation 
 <h2 class="text-center fw-bold mb-5">Strategy Modules</h2>
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="https://blucrane.github.io/OmniMACS-staging/images/bmc.jpg" alt="Brand Positioning" class="img-fluid rounded shadow-sm">
+<img src="{{ '/images/bmc.jpg' | relative_url }}" alt="Brand Positioning" class="img-fluid rounded shadow-sm">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Brand & Go-to-Market Positioning</h3>
@@ -81,7 +81,7 @@ card_summary: We define your business model canvas, architect demand-generation 
 <div class="col-md-4">
 <div class="step-number">2</div>
 <h4 class="fw-bold">Build & Deploy</h4>
-<p class="text-muted">Rapid execution of your strategy, from pitch decks to monetization models.</p>
+<p class="text-muted">Rapid execution of your strategy, from pitch decks to monetisation models.</p>
 </div>
 <div class="col-md-4">
 <div class="step-number">3</div>
@@ -97,6 +97,6 @@ card_summary: We define your business model canvas, architect demand-generation 
 <div class="container">
 <h2 class="display-5 fw-bold mb-3">Ready to stop guessing and start building?</h2>
 <p class="lead mb-5 mx-auto" style="max-width: 600px; font-weight: 500;">Let's define your strategic foundation and prepare for scale.</p>
-<a href="#" class="btn btn-brand-dark btn-lg px-5 py-3">Request a Strategy Call</a>
+<a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-dark btn-lg px-5 py-3">Request a Strategy Call</a>
 </div>
 </section>
