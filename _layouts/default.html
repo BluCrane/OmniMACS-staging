@@ -16,15 +16,15 @@
 	<!-- Custom CSS from mockup -->
 	<link rel="stylesheet" href="{{ '/stylesheets/style.css' | relative_url }}">
 	<!-- favicon -->
-	<link rel="icon" href="/favicon.ico" type="image/x-icon">
+	<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
 </head>
 <body>
 
     <!-- Global Navigation (Header) -->
     <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container">
-            <a class="navbar-brand" href="https://blucrane.github.io/OmniMACS-staging/"><i class="fa-solid fa-chart-line text-primary me-2" style="color: var(--brand-primary) !important;"></i>OmniMACS</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <a class="navbar-brand" href="{{ '/' | relative_url }}"><i class="fa-solid fa-chart-line text-primary me-2" style="color: var(--brand-primary) !important;"></i>OmniMACS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
