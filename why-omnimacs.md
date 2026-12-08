@@ -46,9 +46,9 @@ permalink: /why-omnimacs/
                         </h4>
                         <ul class="list-unstyled text-muted mb-0">
                             <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Generalists serving every industry with recycled playbooks.</li>
-                            <li class="mb-3"><i class="fa-solid fa-minus me-2"></i>Zero engine-room exposure to P&amp;L ownership or marketplace liquidity.</li>
-                            <li class="mb-3"><i class="fa-solid fa-minus me-2"></i>Long-term retainers optimising for vanity metrics over commercial ROI.</li>
-                            <li><i class="fa-solid fa-minus me-2"></i>Months of expensive guesswork before finding product-channel fit.</li>
+                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Zero engine-room exposure to P&amp;L ownership or marketplace liquidity.</li>
+                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Long-term retainers optimising for vanity metrics over commercial ROI.</li>
+                            <li><i class="fa-solid fa-triangle-exclamation me-2"></i>Months of expensive guesswork before finding product-channel fit.</li>
                         </ul>
                     </div>
                 </div>
