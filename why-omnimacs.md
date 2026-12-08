@@ -196,7 +196,7 @@ permalink: /why-omnimacs/
             </div>
             <div class="col-6 col-md-3">
                 <img src="{{ '/images/logos/karan-beef.png' | relative_url }}" alt="Karan Beef (South Africa)" class="img-fluid" style="max-height: 48px; filter: grayscale(100%); opacity: 0.75;">
-                <p class="small text-muted mt-2 mb-0">Karan Beef <span class="d-block opacity-75">South Africa</span></p>
+                <p class="small text-muted mt-2 mb-0"><span class="d-block opacity-75">South Africa</span></p>
             </div>
             <div class="col-6 col-md-3">
                 <img src="{{ '/images/logos/life-insurance-direct.png' | relative_url }}" alt="Life Insurance Direct (Australia)" class="img-fluid" style="max-height: 48px; filter: grayscale(100%); opacity: 0.75;">
