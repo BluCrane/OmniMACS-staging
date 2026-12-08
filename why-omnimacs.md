@@ -16,7 +16,7 @@ permalink: /why-omnimacs/
                 High-Level Commercial Accountability. <span style="color: #0dcaf0;">Granular Digital Execution.</span>
             </h1>
             <p class="hero-subtitle mb-4">
-                Most marketing agencies have never owned a P&amp;L or operated inside a multi-sided platform. We bring nearly three decades of commercial and operational leadership—including 10+ years shaping complex digital ecosystems—directly to your growth engine.
+                Most marketing agencies have never owned a P&amp;L or operated inside a multi-sided platform. We bring nearly three decades of commercial and operational leadership, including 10+ years shaping complex digital ecosystems, directly to your growth engine.
             </p>
             <div class="d-flex justify-content-center gap-3 flex-wrap">
                 <a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-primary btn-lg">Get Your Custom Proposal</a>
@@ -26,13 +26,13 @@ permalink: /why-omnimacs/
     </div>
 </header>
 
-<!-- 2. The Operator Difference (USP + Niche Focus + Methodology) -->
+<!-- 2. The Operational Difference (USP + Niche Focus + Methodology) -->
 <section class="py-5 bg-white">
     <div class="container py-3">
         <div class="text-center mb-5 mx-auto" style="max-width: 760px;">
             <h2 class="display-6 fw-bold mb-3">Engine-Room Reality vs. Agency Theory</h2>
             <p class="lead text-muted">
-                Operational exposure inside startups and global commercial units removes costly trial-and-error—getting the right message in front of the right audience faster.
+                Our operational exposure inside startups and global commercial units removes costly trial-and-error, getting the right message in front of the right audience faster.
             </p>
         </div>
 
@@ -45,7 +45,7 @@ permalink: /why-omnimacs/
                             <i class="fa-solid fa-xmark text-danger me-2"></i>Traditional Marketing Agencies
                         </h4>
                         <ul class="list-unstyled text-muted mb-0">
-                            <li class="mb-3"><i class="fa-solid fa-minus me-2"></i>Generalists serving every industry with recycled playbooks.</li>
+                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Generalists serving every industry with recycled playbooks.</li>
                             <li class="mb-3"><i class="fa-solid fa-minus me-2"></i>Zero engine-room exposure to P&amp;L ownership or marketplace liquidity.</li>
                             <li class="mb-3"><i class="fa-solid fa-minus me-2"></i>Long-term retainers optimising for vanity metrics over commercial ROI.</li>
                             <li><i class="fa-solid fa-minus me-2"></i>Months of expensive guesswork before finding product-channel fit.</li>
@@ -57,10 +57,10 @@ permalink: /why-omnimacs/
                 <div class="card h-100 p-4 shadow-sm" style="border: 2px solid var(--brand-secondary); background-color: var(--brand-light);">
                     <div class="card-body">
                         <h4 class="fw-bold mb-3">
-                            <i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>The OmniMACS Operator Model
+                            <i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>OmniMACS Fractional Partner Model
                         </h4>
                         <ul class="list-unstyled text-muted mb-0">
-                            <li class="mb-3"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>Exclusive Focus:</strong> Built strictly for Platform Startups &amp; B2B Tech Companies—we don't try to be everything to everybody.</li>
+                            <li class="mb-3"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>Exclusive Focus:</strong> Built strictly for Platform Startups &amp; B2B Tech Companies. We don't try to be everything to everybody.</li>
                             <li class="mb-3"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>Commercial DNA:</strong> Hands-on leadership across $40M+ business units, startup funding rounds, and multivendor operations.</li>
                             <li class="mb-3"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>Foundations First:</strong> Solid digital architecture and sharp strategic blueprints before scaling ad spend.</li>
                             <li><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>Modular Execution:</strong> Data-driven, fixed-scope sprints tied directly to pipeline, revenue, and valuation.</li>
@@ -76,7 +76,7 @@ permalink: /why-omnimacs/
                 <div class="p-3">
                     <i class="fa-solid fa-bullseye fa-2x mb-3" style="color: var(--brand-primary);"></i>
                     <h5 class="fw-bold">Niche-Deep Focus</h5>
-                    <p class="text-muted small mb-0">Specialised exclusively in platform business models and B2B technology enablers.</p>
+                    <p class="text-muted small mb-0">Specialise exclusively in platform business models and B2B technology enablers.</p>
                 </div>
             </div>
             <div class="col-md-4">
