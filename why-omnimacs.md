@@ -25,6 +25,34 @@ permalink: /why-omnimacs/
         </div>
     </div>
 </header>
+<!-- 1b. Quick-Scan Methodology Strip -->
+<section class="py-4 bg-white border-top border-bottom">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="p-2">
+                    <i class="fa-solid fa-bullseye fa-lg mb-2" style="color: var(--brand-primary);"></i>
+                    <h5 class="fw-bold mb-1">Niche-Deep Focus</h5>
+                    <p class="text-muted small mb-0">Specialised exclusively in platform business models and B2B tech enablers.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-2">
+                    <i class="fa-solid fa-layer-group fa-lg mb-2" style="color: var(--brand-primary);"></i>
+                    <h5 class="fw-bold mb-1">Systemic Methodology</h5>
+                    <p class="text-muted small mb-0">Resilient digital architecture and strategic clarity before scaling ad spend.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-2">
+                    <i class="fa-solid fa-chart-line fa-lg mb-2" style="color: var(--brand-primary);"></i>
+                    <h5 class="fw-bold mb-1">Outcome-Focused Sprints</h5>
+                    <p class="text-muted small mb-0">Modular execution backed by business intelligence and measurable unit economics.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 <!-- 2. The Operational Difference (USP + Niche Focus + Methodology) -->
 <section class="py-5 bg-white">
@@ -66,31 +94,6 @@ permalink: /why-omnimacs/
                             <li><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>Modular Execution:</strong> Data-driven, fixed-scope sprints tied directly to pipeline, revenue, and valuation.</li>
                         </ul>
                     </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 3-Part Methodology Strip -->
-        <div class="row g-4 text-center pt-2">
-            <div class="col-md-4">
-                <div class="p-3">
-                    <i class="fa-solid fa-bullseye fa-2x mb-3" style="color: var(--brand-primary);"></i>
-                    <h5 class="fw-bold">Niche-Deep Focus</h5>
-                    <p class="text-muted small mb-0">Specialise exclusively in platform business models and B2B technology enablers.</p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="p-3">
-                    <i class="fa-solid fa-layer-group fa-2x mb-3" style="color: var(--brand-primary);"></i>
-                    <h5 class="fw-bold">Systemic Methodology</h5>
-                    <p class="text-muted small mb-0">Prioritises resilient digital architecture and strategic clarity before launching campaigns.</p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="p-3">
-                    <i class="fa-solid fa-chart-line fa-2x mb-3" style="color: var(--brand-primary);"></i>
-                    <h5 class="fw-bold">Outcome-Focused Sprints</h5>
-                    <p class="text-muted small mb-0">High-impact modular execution backed by business intelligence and measurable unit economics.</p>
                 </div>
             </div>
         </div>
