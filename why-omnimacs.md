@@ -190,11 +190,9 @@ permalink: /why-omnimacs/
         <div class="row align-items-center justify-content-center g-4">
             <div class="col-6 col-md-3">
                 <img src="{{ '/images/logos/flight-centre.png' | relative_url }}" alt="Flight Centre Travel Group (Global)" class="img-fluid" style="max-height: 48px; filter: grayscale(100%); opacity: 0.75;">
-                <p class="small text-muted mt-2 mb-0">Flight Centre Travel Group <span class="d-block opacity-75">Global</span></p>
-            </div>
+             </div>
             <div class="col-6 col-md-3">
                 <img src="{{ '/images/logos/cobbleweb.png' | relative_url }}" alt="CobbleWeb (UK)" class="img-fluid" style="max-height: 48px; filter: grayscale(100%); opacity: 0.75;">
-                <p class="small text-muted mt-2 mb-0">CobbleWeb <span class="d-block opacity-75">United Kingdom</span></p>
             </div>
             <div class="col-6 col-md-3">
                 <img src="{{ '/images/logos/karan-beef.png' | relative_url }}" alt="Karan Beef (South Africa)" class="img-fluid" style="max-height: 48px; filter: grayscale(100%); opacity: 0.75;">
@@ -202,7 +200,6 @@ permalink: /why-omnimacs/
             </div>
             <div class="col-6 col-md-3">
                 <img src="{{ '/images/logos/life-insurance-direct.png' | relative_url }}" alt="Life Insurance Direct (Australia)" class="img-fluid" style="max-height: 48px; filter: grayscale(100%); opacity: 0.75;">
-                <p class="small text-muted mt-2 mb-0">Life Insurance Direct <span class="d-block opacity-75">Australia</span></p>
             </div>
         </div>
     </div>
