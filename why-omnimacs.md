@@ -13,7 +13,7 @@ permalink: /why-omnimacs/
                 Why OmniMACS?
             </span>
             <h1 class="display-4 fw-bold mb-3">
-                High-Level Commercial Accountability. <span style="color: #0dcaf0;">Granular Digital Execution.</span>
+                Commercial Accountability. <span style="color: #0dcaf0;">Granular Execution.</span>
             </h1>
             <p class="hero-subtitle mb-4">
                 Most marketing agencies have never owned a P&amp;L or operated inside a multi-sided platform. We bring nearly three decades of commercial and operational leadership, including 10+ years shaping complex digital ecosystems, directly to your growth engine.
