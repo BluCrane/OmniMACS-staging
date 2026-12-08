@@ -185,7 +185,7 @@ permalink: /why-omnimacs/
 <section class="py-5 bg-white border-top border-bottom">
     <div class="container text-center">
         <p class="text-uppercase small fw-semibold text-muted mb-4" style="letter-spacing: 0.08em;">
-            Leadership &amp; Sector-leading companies we have worked with
+            Sector-leading companies we have worked with
         </p>
         <div class="row align-items-center justify-content-center g-4">
             <div class="col-6 col-md-3">
