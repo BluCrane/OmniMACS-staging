@@ -118,7 +118,7 @@ permalink: /why-omnimacs/
                         <span class="text-uppercase small fw-semibold text-muted mb-1">B2B Tech Positioning &amp; Lead Gen</span>
                         <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">50%+ YoY</div>
                         <p class="small fw-semibold mb-3" style="color: var(--brand-dark);">Revenue Growth for 4 Consecutive Years </p>
-                        <p class="small fw-semibold mb-3" style="color: var(--brand-secondary);">CobbleWeb (UK): software agency that specialises in online marketplace development</p>
+                        <p class="small fw-semibold mb-3" style="color: var(--brand-secondary);">CobbleWeb <span class="fi fi-uk me-1"></span>: software agency that specialises in online marketplace development</p>
                         <p class="text-muted small">
                             Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
                         </p>
