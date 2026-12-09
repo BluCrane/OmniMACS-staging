@@ -32,8 +32,8 @@ permalink: /why-omnimacs/
             <div class="col-md-4">
                 <div class="p-2">
                     <i class="fa-solid fa-bullseye fa-lg mb-2" style="color: var(--brand-primary);"></i>
-                    <h5 class="fw-bold mb-1">Niche-Deep Focus</h5>
-                    <p class="text-muted small mb-0">Specialised exclusively in platform business models and B2B tech enablers.</p>
+                    <h5 class="fw-bold mb-1">Niche Focus</h5>
+                    <p class="text-muted small mb-0">Specialise exclusively in platform business models and B2B tech enablers.</p>
                 </div>
             </div>
             <div class="col-md-4">
@@ -58,7 +58,7 @@ permalink: /why-omnimacs/
 <section class="py-5 bg-white">
     <div class="container py-3">
         <div class="text-center mb-5 mx-auto" style="max-width: 760px;">
-            <h2 class="display-6 fw-bold mb-3">Engine-Room Reality vs. Agency Theory</h2>
+            <h2 class="display-6 fw-bold mb-3">Engine-Room Reality vs Agency Theory</h2>
             <p class="lead text-muted">
                 Our operational exposure inside startups and global commercial units removes costly trial-and-error, getting the right message in front of the right audience faster.
             </p>
@@ -74,8 +74,8 @@ permalink: /why-omnimacs/
                         </h4>
                         <ul class="list-unstyled text-muted mb-0">
                             <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Generalists serving every industry with recycled playbooks.</li>
-                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Zero engine-room exposure to P&amp;L ownership or marketplace liquidity.</li>
-                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Long-term retainers optimising for vanity metrics over commercial ROI.</li>
+                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>No operational exposure to relevant P&amp;L ownership or platform liquidity.</li>
+                            <li class="mb-3"><i class="fa-solid fa-triangle-exclamation me-2"></i>Long-term retainers optimising for misaligned metrics over commercial ROI.</li>
                             <li><i class="fa-solid fa-triangle-exclamation me-2"></i>Months of expensive guesswork before finding product-channel fit.</li>
                         </ul>
                     </div>
@@ -117,7 +117,8 @@ permalink: /why-omnimacs/
                     <div class="card-body d-flex flex-column">
                         <span class="text-uppercase small fw-semibold text-muted mb-1">B2B Tech Positioning &amp; Lead Gen</span>
                         <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">50%+ YoY</div>
-                        <p class="small fw-semibold mb-3" style="color: var(--brand-primary);">Revenue Growth for 4 Consecutive Years — CobbleWeb (UK)</p>
+                        <p class="small fw-semibold mb-3" style="color: var(--brand-dark);">Revenue Growth for 4 Consecutive Years </p>
+                        <p class="small fw-semibold mb-3" style="color: var(--brand-secondary);">CobbleWeb (UK): software agency that specialises in online marketplace development</p>
                         <p class="text-muted small">
                             Led brand positioning, business intelligence, landing page optimisation, content marketing, paid media, and lead generation to attract high-calibre marketplace startups to CobbleWeb's product and software development services.
                         </p>
