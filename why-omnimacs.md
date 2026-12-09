@@ -120,10 +120,10 @@ permalink: /why-omnimacs/
                         <p class="small fw-semibold mb-3" style="color: var(--brand-dark);">Revenue Growth for 4 Consecutive Years </p>
                         <p class="small fw-semibold mb-3" style="color: var(--brand-secondary);">CobbleWeb (UK): software agency that specialises in online marketplace development</p>
                         <p class="text-muted small">
-                            Led brand positioning, business intelligence, landing page optimisation, content marketing, paid media, and lead generation to attract high-calibre marketplace startups to CobbleWeb's product and software development services.
+                            Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
                         </p>
                         <div class="mt-auto pt-3 border-top">
-                            <p class="small fw-bold mb-2">Calibre of Platform Clients Attracted:</p>
+                            <p class="small fw-bold mb-2">Calibre of Client Portfolio:</p>
                             <ul class="list-unstyled text-muted small mb-0">
                                 <li class="mb-1"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>FanPass:</strong> Event tickets (GBP 8-figure turnover)</li>
                                 <li class="mb-1"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i><strong>MobyPark:</strong> Parking space app (acquired)</li>
