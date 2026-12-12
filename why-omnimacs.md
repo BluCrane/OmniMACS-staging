@@ -150,14 +150,29 @@ permalink: /why-omnimacs/
             </div>
 	<!-- Case 2: Flight Centre -->
             <div class="col-lg-4">
-                <div class="card pillar-card p-4 h-100">
-                    <div class="card-body d-flex flex-column">
-                        <span class="text-uppercase small fw-semibold text-muted mb-1">Full-Stack Commercial Scale</span>
+                <div class="card pillar-card h-100 overflow-hidden">
+                    <div class="card-header border-bottom p-4" style="background-color: #F2F4F9;">
+                        <span class="text-uppercase small fw-semibold text-muted d-block mb-1">Full-Stack Commercial Scale</span>
                         <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">$40M+</div>
-                        <p class="small fw-semibold mb-3" style="color: var(--brand-primary);">Business Unit Turnover &amp; 20%+ YoY Growth — Flight Centre Travel Group</p>
-                        <p class="text-muted small">
-                            Scaled a major commercial business unit within one of the world's largest travel groups, combining strategic P&amp;L ownership with operational execution.
-                        </p>
+                        <p class="small fw-semibold mb-0" style="color: var(--brand-dark);">Annual Turnover with 20%+ YoY Growth</p>
+                    </div>
+    			<div class="card-body p-4 d-flex flex-column">
+                        <div class="ps-3 mb-3" style="border-left: 3px solid var(--brand-primary);">
+							<div class="fw-bold d-flex align-items-center gap-2" style="color: var(--brand-dark);">
+								<span>Flight Centre Travel Group</span>
+								<span class="fi fi-za rounded-1" title="South Africa" aria-label="South Africa"></span>
+							</div>
+							<div class="small text-muted mt-1">Major global travel retailer that operates over 30 leisure & corporate brands.
+							</div>
+						</div>  
+                       	<div class="mb-3">
+    <p class="small fw-bold mb-1" style="color: var(--brand-dark);">
+        <i class="fa-solid fa-gears me-2" style="color: var(--brand-secondary);"></i>
+    </p>
+    <p class="text-muted small mb-0">
+        Scaled a regional business unit within the South African subsidiary, combining strategic P&L ownership with operational execution.
+    </p>
+</div>
                         <div class="mt-auto pt-3 border-top">
                             <p class="small fw-bold mb-2">Operational Scope:</p>
                             <ul class="list-unstyled text-muted small mb-0">
