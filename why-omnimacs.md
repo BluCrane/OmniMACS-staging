@@ -116,7 +116,7 @@ permalink: /why-omnimacs/
                 <div class="card pillar-card h-100 overflow-hidden">
                     <div class="card-header border-bottom p-4" style="background-color: #F2F4F9;">
                         <span class="text-uppercase small fw-semibold text-muted d-block mb-1">B2B Tech Positioning &amp; Lead Gen</span>
-                        <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">50%+ YoY</div>
+                        <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">50%+</div>
                         <p class="small fw-semibold mb-0" style="color: var(--brand-dark);">Revenue Growth for 4 Consecutive Years</p>
                     </div>
     			<div class="card-body p-4 d-flex flex-column">
