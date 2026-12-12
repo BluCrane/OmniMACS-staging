@@ -263,10 +263,10 @@ permalink: /why-omnimacs/
                         <h3 class="fw-bold mb-3">Fixed-Scope Modular Sprints</h3>
                         <p class="fw-semibold mb-3" style="color: var(--brand-dark);">Pay only for the modules you need.</p>
                         <p class="text-muted">
-                            No bloated 12-month retainers or paying for services you don't use. Every engagement is structured around clear, milestone-based modules tailored to your current stage of scale.
+                            No bloated 12-month retainers or paying for services you don't use. Every engagement is structured around clear, milestone-based modules tailored to your current stage or scale.
                         </p>
                         <p class="text-muted small mb-4">
-                            <strong>Example:</strong> Already have a validated strategy? Start strictly with a Digital Footprint Audit and a short-burst test campaign to collect product-channel fit data—then scale only what proves ROI.
+                            <strong>Example:</strong> Already have a validated strategy? Start strictly with a Digital Footprint Audit and a short-burst test campaign to collect product-channel fit data. Then scale only what proves ROI.
                         </p>
                         <div class="mt-auto">
                             <a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-outline-brand">Scope Your Custom Sprint</a>
@@ -274,8 +274,7 @@ permalink: /why-omnimacs/
                     </div>
                 </div>
             </div>
-
-            <!-- Vetted Technical Partnerships -->
+<!-- Vetted Technical Partnerships -->
             <div class="col-lg-6">
                 <div class="card h-100 border-0 shadow-sm p-4 p-md-5 bg-white">
                     <div class="card-body d-flex flex-column">
@@ -286,7 +285,7 @@ permalink: /why-omnimacs/
                             Great growth architecture requires a platform built to convert and scale. While OmniMACS remains completely independent in evaluating your tech stack, we maintain strategic partnerships with proven specialists in multivendor platform development.
                         </p>
                         <p class="text-muted small mb-4">
-                            When your roadmap requires custom marketplace engineering or complex technical builds, we connect you directly with vetted development partners—ensuring seamless alignment between product and growth.
+                            When your roadmap requires custom marketplace engineering or complex technical builds, we connect you directly with vetted development partners, ensuring seamless alignment between product and growth.
                         </p>
                         <div class="mt-auto">
                             <a href="{{ '/growth-architecture/' | relative_url }}" class="btn btn-outline-brand">Explore Digital Architecture</a>
