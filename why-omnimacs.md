@@ -120,9 +120,14 @@ permalink: /why-omnimacs/
                         <p class="small fw-semibold mb-0" style="color: var(--brand-dark);">Revenue Growth for 4 Consecutive Years</p>
                     </div>
     <div class="card-body p-4 d-flex flex-column">
-                         <p class="small fw-semibold mb-3" style="color: var(--brand-dark);">
-    CobbleWeb <span class="fi fi-gb rounded-1 ms-1" title="United Kingdom" aria-label="United Kingdom"></span> — Software agency specialising in online marketplace development
-</p>   
+                        <div class="ps-3 mb-3" style="border-left: 3px solid var(--brand-primary);">
+							<div class="fw-bold d-flex align-items-center gap-2" style="color: var(--brand-dark);">
+								<span>CobbleWeb</span>
+								<span class="fi fi-gb rounded-1" title="United Kingdom" aria-label="United Kingdom"></span>
+							</div>
+							<div class="small text-muted mt-1">Software agency specialising in online marketplace development
+							</div>
+						</div>  
                         <p class="text-muted small">
                             Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
                         </p>
