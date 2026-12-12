@@ -128,12 +128,9 @@ permalink: /why-omnimacs/
 							<div class="small text-muted mt-1">Software agency specialising in online marketplace development
 							</div>
 						</div>  
-                       <div class="mb-3">
-    						<p class="small fw-bold mb-1" style="color: var(--brand-dark);">
-        					<i class="fa-solid fa-gears me-2" style="color: var(--brand-primary);"></i>Key Activities
-    						</p>
-    						<p class="text-muted small mb-0">
-        					Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
+                       	<div class="d-flex align-items-start gap-2 mb-3">
+    						<i class="fa-solid fa-gears mt-1" style="color: var(--brand-primary);"></i>
+    						<p class="text-muted small mb-0">Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
     						</p>
 						</div>
                         <div class="mt-auto pt-3 border-top">
