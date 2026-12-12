@@ -130,7 +130,7 @@ permalink: /why-omnimacs/
 						</div>  
                        	<div class="mb-3">
     <p class="small fw-bold mb-1" style="color: var(--brand-dark);">
-        <i class="fa-solid fa-gears me-2" style="color: var(--brand-primary);"></i>
+        <i class="fa-solid fa-gears me-2" style="color: var(--brand-secondary);"></i>
     </p>
     <p class="text-muted small mb-0">
         Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
