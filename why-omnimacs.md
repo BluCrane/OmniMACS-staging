@@ -110,7 +110,7 @@ permalink: /why-omnimacs/
             </p>
         </div>
 
-        <div class="row g-4">
+<div class="row g-4">
             <!-- Case 1: CobbleWeb -->
             <div class="col-lg-4">
                 <div class="card pillar-card h-100 overflow-hidden">
@@ -128,9 +128,14 @@ permalink: /why-omnimacs/
 							<div class="small text-muted mt-1">Software agency specialising in online marketplace development
 							</div>
 						</div>  
-                        <p class="text-muted small">
-                            Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
-                        </p>
+                       <div class="mb-3">
+    						<p class="small fw-bold mb-1" style="color: var(--brand-dark);">
+        					<i class="fa-solid fa-gears me-2" style="color: var(--brand-primary);"></i>Key Activities
+    						</p>
+    						<p class="text-muted small mb-0">
+        					Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
+    						</p>
+						</div>
                         <div class="mt-auto pt-3 border-top">
                             <p class="small fw-bold mb-2">Calibre of Client Portfolio:</p>
                             <ul class="list-unstyled text-muted small mb-0">
@@ -143,8 +148,7 @@ permalink: /why-omnimacs/
                     </div>
                 </div>
             </div>
-
-            <!-- Case 2: Flight Centre -->
+	<!-- Case 2: Flight Centre -->
             <div class="col-lg-4">
                 <div class="card pillar-card p-4 h-100">
                     <div class="card-body d-flex flex-column">
@@ -165,8 +169,7 @@ permalink: /why-omnimacs/
                     </div>
                 </div>
             </div>
-
-            <!-- Case 3: Eventerprise AG -->
+	<!-- Case 3: Eventerprise AG -->
             <div class="col-lg-4">
                 <div class="card pillar-card p-4 h-100">
                     <div class="card-body d-flex flex-column">
