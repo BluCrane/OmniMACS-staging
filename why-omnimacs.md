@@ -186,20 +186,35 @@ permalink: /why-omnimacs/
             </div>
 	<!-- Case 3: Eventerprise AG -->
             <div class="col-lg-4">
-                <div class="card pillar-card p-4 h-100">
-                    <div class="card-body d-flex flex-column">
-                        <span class="text-uppercase small fw-semibold text-muted mb-1">Platform Economy &amp; Funding</span>
-                        <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">$1M+ Seed</div>
-                        <p class="small fw-semibold mb-3" style="color: var(--brand-primary);">International Funding Round — Eventerprise AG</p>
-                        <p class="text-muted small">
-                            Embedded directly within the startup team to tackle core multivendor marketplace challenges—spanning investor readiness, supply curation, and platform UX.
-                        </p>
+                <div class="card pillar-card h-100 overflow-hidden">
+                    <div class="card-header border-bottom p-4" style="background-color: #F2F4F9;">
+                        <span class="text-uppercase small fw-semibold text-muted d-block mb-1">Platform Economy & Startup Funding</span>
+                        <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">$1M+</div>
+                        <p class="small fw-semibold mb-0" style="color: var(--brand-dark);">International Seed Funding Round</p>
+                    </div>
+    			<div class="card-body p-4 d-flex flex-column">
+                        <div class="ps-3 mb-3" style="border-left: 3px solid var(--brand-primary);">
+							<div class="fw-bold d-flex align-items-center gap-2" style="color: var(--brand-dark);">
+								<span>Eventerprise AG</span>
+								<span class="fi fi-ch rounded-1" title="Switzerland" aria-label="Switzerland"></span>
+							</div>
+							<div class="small text-muted mt-1">Early-stage SaaS marketplace for the global events industry.
+							</div>
+						</div>  
+                       	<div class="mb-3">
+    <p class="small fw-bold mb-1" style="color: var(--brand-dark);">
+        <i class="fa-solid fa-gears me-2" style="color: var(--brand-secondary);"></i>
+    </p>
+    <p class="text-muted small mb-0">
+        Embedded directly within the startup team to tackle core multivendor marketplace challenges, spanning investor readiness, supply curation, and platform UX.
+    </p>
+</div>
                         <div class="mt-auto pt-3 border-top">
                             <p class="small fw-bold mb-2">Key Deliverables:</p>
                             <ul class="list-unstyled text-muted small mb-0">
-                                <li class="mb-1"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>Investor pitch praised as <em>"outstanding"</em> and <em>"compelling"</em> by Silicon Valley angel investor Peter Henry.</li>
+                                <li class="mb-1"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>Investor pitch praised as <em>"outstanding"</em> and <em>"compelling"</em> by Silicon Valley angel investors.</li>
                                 <li class="mb-1"><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>Built a scalable, cost-effective supplier curation process to guarantee inventory quality.</li>
-                                <li><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>Led a full platform overhaul: navigation, page layouts, user flows, and content.</li>
+                                <li><i class="fa-solid fa-check me-2" style="color: var(--brand-primary);"></i>Contributed to full platform overhaul: navigation, page layouts, user flows, and content.</li>
                             </ul>
                         </div>
                     </div>
