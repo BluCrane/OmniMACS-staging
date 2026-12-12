@@ -119,7 +119,7 @@ permalink: /why-omnimacs/
                         <div class="display-5 fw-bold mb-1" style="color: var(--brand-dark);">50%+ YoY</div>
                         <p class="small fw-semibold mb-0" style="color: var(--brand-dark);">Revenue Growth for 4 Consecutive Years</p>
                     </div>
-    <div class="card-body p-4 d-flex flex-column">
+    			<div class="card-body p-4 d-flex flex-column">
                         <div class="ps-3 mb-3" style="border-left: 3px solid var(--brand-primary);">
 							<div class="fw-bold d-flex align-items-center gap-2" style="color: var(--brand-dark);">
 								<span>CobbleWeb</span>
@@ -128,11 +128,14 @@ permalink: /why-omnimacs/
 							<div class="small text-muted mt-1">Software agency specialising in online marketplace development
 							</div>
 						</div>  
-                       	<div class="d-flex align-items-start gap-2 mb-3">
-    						<i class="fa-solid fa-gears mt-1" style="color: var(--brand-primary);"></i>
-    						<p class="text-muted small mb-0">Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
-    						</p>
-						</div>
+                       	<div class="mb-3">
+    <p class="small fw-bold mb-1" style="color: var(--brand-dark);">
+        <i class="fa-solid fa-gears me-2" style="color: var(--brand-primary);"></i>
+    </p>
+    <p class="text-muted small mb-0">
+        Brand positioning, business intelligence, landing page optimisation, content marketing, and paid media campaigns to attract high-calibre marketplace startups and scaleups.
+    </p>
+</div>
                         <div class="mt-auto pt-3 border-top">
                             <p class="small fw-bold mb-2">Calibre of Client Portfolio:</p>
                             <ul class="list-unstyled text-muted small mb-0">
